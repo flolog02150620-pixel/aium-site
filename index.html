@@ -66,4 +66,369 @@
         <button type="button" data-open-album="the-dreamer" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-band-cream/30 text-band-cream text-sm hover:border-band-amber hover:text-band-amber transition-colors">
           <span>THE DREAMER · 달 · THE DREAMER</span>
         </button>
-        <button type="button" data-open-album="star" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-band-cream/30 text-band-cream text-sm hover:border-band-sage hover:text
+        <button type="button" data-open-album="star" class="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-band-cream/30 text-band-cream text-sm hover:border-band-sage hover:text-band-sage transition-colors">
+          <span>STAR</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. About -->
+  <section id="about" class="py-20 md:py-24 border-b border-band-border">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <p class="text-xs uppercase tracking-[0.22em] text-band-amber">01 · About</p>
+        <h2 class="font-serif text-3xl sm:text-4xl">아이움 (AIUM)</h2>
+        <p class="text-band-creamMuted leading-relaxed">
+          스쳐 지나가는 골목의 저녁 공기를 담은 '안덕벌', 서툴지만 빛나는 순간의 '청춘', 밤하늘의 감정을 조용히 비추는 '달'과 'STAR', 그리고 꿈의 경계를 유영하는 'THE DREAMER'까지 멜로디와 밴드 사운드로 엮어냅니다.
+        </p>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="rounded-2xl overflow-hidden border border-band-border bg-band-panel">
+          <img
+            src="사진/프로필사진/아이움/KakaoTalk_20261228_143956612.jpg"
+            alt="밴드 아이움(AIUM) 프로필 사진"
+            class="w-full aspect-[16/10] object-cover"
+            onerror="this.replaceWith(createImageFallback('사진/프로필사진/아이움/KakaoTalk_20261228_143956612.jpg'))"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Members -->
+  <section id="members" class="py-20 md:py-24 border-b border-band-border">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-10">
+        <p class="text-xs uppercase tracking-[0.22em] text-band-amber">02 · Members Duo</p>
+        <h2 class="font-serif text-3xl sm:text-4xl mt-2">멤버 소개</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="rounded-2xl overflow-hidden border border-band-border bg-band-panel">
+          <img
+            src="사진/프로필사진/민원기/KakaoTalk_20261228_143956612.jpg"
+            alt="민원기 프로필 사진"
+            class="w-full aspect-[4/3] object-cover"
+            onerror="this.replaceWith(createImageFallback('사진/프로필사진/민원기/KakaoTalk_20261228_143956612.jpg'))"
+          />
+          <div class="p-6">
+            <p class="text-xs uppercase tracking-[0.2em] text-band-amber">Guitar · Vocal</p>
+            <h3 class="font-serif text-2xl mt-1">민원기</h3>
+            <p class="text-sm text-band-creamMuted mt-2">기타와 보컬을 맡아 서사의 중심과 질감을 이끕니다.</p>
+          </div>
+        </article>
+        <article class="rounded-2xl overflow-hidden border border-band-border bg-band-panel">
+          <img
+            src="사진/프로필사진/김도영/KakaoTalk_20261228_143956612.jpg"
+            alt="김도영 프로필 사진"
+            class="w-full aspect-[4/3] object-cover"
+            onerror="this.replaceWith(createImageFallback('사진/프로필사진/김도영/KakaoTalk_20261228_143956612.jpg'))"
+          />
+          <div class="p-6">
+            <p class="text-xs uppercase tracking-[0.2em] text-band-sage">Bass · Keyboard</p>
+            <h3 class="font-serif text-2xl mt-1">김도영</h3>
+            <p class="text-sm text-band-creamMuted mt-2">베이스와 키보드로 공간감과 리듬의 결을 채웁니다.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Discography -->
+  <section id="discography" class="py-20 md:py-24 border-b border-band-border">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="mb-10">
+        <p class="text-xs uppercase tracking-[0.22em] text-band-amber">03 · Discography</p>
+        <h2 class="font-serif text-3xl sm:text-4xl mt-2">앨범 및 트랙</h2>
+      </div>
+      <div id="album-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- 4. Contact / Links -->
+  <section id="contact" class="py-16">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <p class="font-serif text-xl tracking-[0.18em]">AIUM (아이움)</p>
+        <p class="text-sm text-band-creamMuted mt-1">민원기 · 김도영</p>
+      </div>
+      <div class="flex flex-wrap gap-3 text-sm">
+        <a href="https://www.youtube.com/@%EC%95%84%EC%9D%B4%EC%9B%80bandIUM" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-band-border hover:border-band-amber transition-colors">YouTube</a>
+        <a href="https://www.instagram.com/band.ium0610?bqrl=MXZ2Ym8waXVhN2R5dA==" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-band-border hover:border-band-amber transition-colors">Instagram</a>
+        <a href="https://www.melon.com/artist/timeline.htm?artistId=2943094" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-band-border hover:border-band-amber transition-colors">Melon</a>
+        <a href="https://open.spotify.com/intl-ko/artist/1lE2GPGnUziSxxwAfggsnn" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full border border-band-border hover:border-band-amber transition-colors">Spotify</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Album Modal -->
+  <div id="album-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl border border-band-border bg-band-panel p-6 sm:p-8">
+      <button type="button" id="modal-close" class="absolute top-5 right-5 px-3 py-1.5 rounded-lg border border-band-border text-sm text-band-creamMuted hover:text-band-cream">닫기</button>
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-6">
+        <div class="sm:col-span-5">
+          <img id="modal-cover" src="" alt="" class="hidden w-full aspect-square object-cover rounded-xl border border-band-border" />
+        </div>
+        <div class="sm:col-span-7 space-y-3">
+          <div class="flex flex-wrap items-center gap-2 text-xs text-band-amber uppercase tracking-widest">
+            <span id="modal-type"></span>
+            <span>·</span>
+            <span id="modal-release-meta"></span>
+          </div>
+          <p id="modal-en" class="text-xs uppercase tracking-[0.2em] text-band-creamMuted"></p>
+          <h3 id="modal-title" class="font-serif text-3xl"></h3>
+          <p id="modal-desc" class="text-sm text-band-creamMuted leading-relaxed"></p>
+        </div>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-band-border grid grid-cols-1 md:grid-cols-12 gap-6">
+        <div class="md:col-span-5 space-y-2">
+          <p class="text-xs uppercase tracking-widest text-band-creamMuted">Tracks</p>
+          <div id="modal-tracklist" class="space-y-2"></div>
+        </div>
+        <div class="md:col-span-7 rounded-xl border border-band-border bg-band-dark/70 p-5 space-y-4">
+          <div>
+            <h4 id="track-title" class="font-serif text-2xl"></h4>
+            <p id="track-note" class="text-sm text-band-creamMuted mt-1"></p>
+          </div>
+          <div id="track-credits" class="grid grid-cols-2 gap-3 text-xs border-t border-band-border pt-3"></div>
+          <div class="border-t border-band-border pt-3 space-y-2">
+            <p class="text-xs uppercase tracking-widest text-band-creamMuted">Lyrics</p>
+            <p id="track-lyrics-note" class="text-xs text-band-creamMuted leading-relaxed"></p>
+            <a id="track-lyrics-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-block text-xs text-band-amber underline">외부에서 가사 검색</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function createImageFallback(src) {
+      const box = document.createElement('div');
+      box.className = 'w-full aspect-[4/3] flex flex-col items-center justify-center bg-band-dark text-band-creamMuted text-xs p-4 text-center';
+      box.textContent = `이미지를 불러올 수 없습니다: ${src}`;
+      return box;
+    }
+
+    const albumsData = {
+      memories: {
+        id: 'memories',
+        title: 'MEMORIES',
+        en: 'MEMORIES RELEASE',
+        formatLabel: 'Release',
+        releaseYear: '',
+        releaseNote: 'Release TBA',
+        cover: '사진/앨범표지사진/MEMORIES/KakaoTalk_20261228_143956612_01.jpg',
+        summary: '청춘과 안덕벌을 묶어낸 아이움(AIUM)의 기억 아카이브.',
+        trackOrder: ['청춘', '안덕벌'],
+        tracks: [
+          {
+            no: '01',
+            title: '청춘',
+            duration: '—',
+            note: '서툴지만 가장 선명했던 계절의 잔상을 담은 트랙.',
+            lyricsText: '',
+            credits: { lyrics: 'AIUM', composed: 'AIUM', arranged: 'AIUM', instruments: '민원기, 김도영' },
+          },
+          {
+            no: '02',
+            title: '안덕벌',
+            duration: '—',
+            note: '저녁 공기가 내려앉는 골목의 풍경을 그린 트랙.',
+            lyricsText: '',
+            credits: { lyrics: 'AIUM', composed: 'AIUM', arranged: 'AIUM', instruments: '민원기, 김도영' },
+          },
+        ],
+      },
+      'the-dreamer': {
+        id: 'the-dreamer',
+        title: 'THE DREAMER',
+        en: 'THE DREAMER RELEASE',
+        formatLabel: 'Release',
+        releaseYear: '',
+        releaseNote: 'Release TBA',
+        cover: '사진/앨범표지사진/THE DREAMER/KakaoTalk_20261228_143956612_02.jpg',
+        summary: '달과 THE DREAMER를 담은 꿈의 경계선 릴리즈.',
+        trackOrder: ['달', 'THE DREAMER'],
+        tracks: [
+          {
+            no: '01',
+            title: '달',
+            duration: '—',
+            note: '고요한 밤하늘 아래 감정의 결을 비추는 트랙.',
+            lyricsText: '',
+            credits: { lyrics: 'AIUM', composed: 'AIUM', arranged: 'AIUM', instruments: '민원기, 김도영' },
+          },
+          {
+            no: '02',
+            title: 'THE DREAMER',
+            duration: '—',
+            note: '꿈꾸는 이들의 걸음을 멈추지 않게 하는 타이틀 트랙.',
+            lyricsText: '',
+            credits: { lyrics: 'AIUM', composed: 'AIUM', arranged: 'AIUM', instruments: '민원기, 김도영' },
+          },
+        ],
+      },
+      star: {
+        id: 'star',
+        title: 'STAR',
+        en: 'STAR RELEASE',
+        formatLabel: 'Single',
+        releaseYear: '',
+        releaseNote: 'Release TBA',
+        cover: '사진/앨범표지사진/STAR/KakaoTalk_20261228_143956612_03.jpg',
+        summary: '어둠 속에서 길을 밝히는 작은 빛을 노래한 릴리즈.',
+        trackOrder: ['STAR'],
+        tracks: [
+          {
+            no: '01',
+            title: 'STAR',
+            duration: '—',
+            note: '잔잔한 여운과 함께 끝까지 남는 별빛 트랙.',
+            lyricsText: '',
+            credits: { lyrics: 'AIUM', composed: 'AIUM', arranged: 'AIUM', instruments: '민원기, 김도영' },
+          },
+        ],
+      },
+    };
+
+    const albumGrid = document.getElementById('album-grid');
+    const albumModal = document.getElementById('album-modal');
+    const modalClose = document.getElementById('modal-close');
+
+    function renderAlbumCards() {
+      albumGrid.innerHTML = Object.values(albumsData)
+        .map((album) => {
+          const trackNames = album.trackOrder.join(' · ');
+          const meta = album.releaseYear || album.releaseNote || 'Release TBA';
+          return `
+            <article class="group rounded-2xl overflow-hidden border border-band-border bg-band-panel flex flex-col">
+              <button type="button" data-open-album="${album.id}" class="text-left flex-1 flex flex-col">
+                <div class="overflow-hidden bg-band-dark">
+                  <img
+                    src="${album.cover}"
+                    alt="${album.title} 앨범 표지"
+                    class="w-full aspect-square object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                    onerror="this.replaceWith(createImageFallback('${album.cover}'))"
+                  />
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between space-y-3">
+                  <div>
+                    <div class="flex items-center justify-between text-xs text-band-amber uppercase tracking-widest">
+                      <span>${album.formatLabel}</span>
+                      <span>${meta}</span>
+                    </div>
+                    <h3 class="font-serif text-2xl mt-2">${album.title}</h3>
+                    <p class="text-sm text-band-creamMuted mt-1">${trackNames}</p>
+                  </div>
+                  <span class="text-xs text-band-cream/80 underline">트랙 및 크레딧 보기</span>
+                </div>
+              </button>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    function selectTrack(track, tracklistEl) {
+      tracklistEl.querySelectorAll('[data-track-no]').forEach((el) => {
+        const active = el.getAttribute('data-track-no') === track.no;
+        el.classList.toggle('border-band-amber', active);
+        el.classList.toggle('bg-band-panel', active);
+      });
+
+      document.getElementById('track-title').textContent = `${track.no} · ${track.title}`;
+      document.getElementById('track-note').textContent = track.note || '';
+
+      const creditsEl = document.getElementById('track-credits');
+      creditsEl.innerHTML = `
+        <div><span class="text-band-creamMuted block">작사</span><span>${track.credits.lyrics}</span></div>
+        <div><span class="text-band-creamMuted block">작곡</span><span>${track.credits.composed}</span></div>
+        <div><span class="text-band-creamMuted block">편곡</span><span>${track.credits.arranged}</span></div>
+        <div><span class="text-band-creamMuted block">연주</span><span>${track.credits.instruments}</span></div>
+      `;
+
+      const lyricsNote = document.getElementById('track-lyrics-note');
+      const lyricsLink = document.getElementById('track-lyrics-link');
+      if (track.lyricsText && track.lyricsText.trim()) {
+        lyricsNote.classList.remove('whitespace-pre-line');
+        lyricsNote.classList.add('whitespace-pre-line');
+        lyricsNote.textContent = track.lyricsText.trim();
+      } else {
+        lyricsNote.textContent = '등록된 가사 전문이 없습니다. 아래 링크로 공식 가사를 검색해 보세요.';
+      }
+      lyricsLink.href = `https://www.google.com/search?q=${encodeURIComponent(`아이움 AIUM ${track.title} 가사`)}`;
+    }
+
+    function openAlbumModal(albumId) {
+      const album = albumsData[albumId];
+      if (!album) return;
+
+      const coverImg = document.getElementById('modal-cover');
+      if (album.cover) {
+        coverImg.src = album.cover;
+        coverImg.alt = `${album.title} 앨범 표지`;
+        coverImg.classList.remove('hidden');
+      } else {
+        coverImg.classList.add('hidden');
+      }
+
+      document.getElementById('modal-type').textContent = album.formatLabel;
+      document.getElementById('modal-release-meta').textContent = album.releaseYear ? album.releaseYear : (album.releaseNote || 'Release TBA');
+      document.getElementById('modal-en').textContent = album.en;
+      document.getElementById('modal-title').textContent = album.title;
+      document.getElementById('modal-desc').textContent = album.summary;
+
+      const sortedTracks = [...album.tracks].sort((a, b) => {
+        const ia = album.trackOrder.indexOf(a.title);
+        const ib = album.trackOrder.indexOf(b.title);
+        return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+      });
+
+      const tracklistEl = document.getElementById('modal-tracklist');
+      tracklistEl.innerHTML = sortedTracks
+        .map((t) => `
+          <button type="button" data-track-no="${t.no}" class="w-full px-4 py-3 rounded-xl border border-band-border bg-band-dark/50 hover:border-band-amber/60 flex items-center justify-between text-left transition-colors">
+            <div class="flex items-center gap-3">
+              <span class="font-serif text-sm text-band-amber">${t.no}</span>
+              <span class="text-sm text-band-cream font-medium">${t.title}</span>
+            </div>
+            <span class="text-xs text-band-creamMuted">${t.duration}</span>
+          </button>
+        `)
+        .join('');
+
+      sortedTracks.forEach((track) => {
+        const btn = tracklistEl.querySelector(`[data-track-no="${track.no}"]`);
+        btn.addEventListener('click', () => selectTrack(track, tracklistEl));
+      });
+
+      selectTrack(sortedTracks[0], tracklistEl);
+      albumModal.classList.remove('hidden');
+      albumModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAlbumModal() {
+      albumModal.classList.add('hidden');
+      albumModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-open-album]');
+      if (trigger) openAlbumModal(trigger.getAttribute('data-open-album'));
+    });
+
+    modalClose.addEventListener('click', closeAlbumModal);
+    albumModal.addEventListener('click', (e) => {
+      if (e.target === albumModal) closeAlbumModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAlbumModal();
+    });
+
+    renderAlbumCards();
+  </script>
+</body>
+</html>
